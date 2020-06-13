@@ -5,3 +5,9 @@
 ### [Presentación Prueba de Concepto](https://docs.google.com/presentation/d/1olp9QkN7IKa0VqUasYsd8UXuGSPbcgQzQ41o755WJu8/edit?usp=sharing)
 
 ### [Diagrama Arquitectura](https://drive.google.com/open?id=1qpzLv42VMKxtIEmQ4c9CtCfxKSDRW9JC)
+
+### [Casos de Uso Iteración 1](https://drive.google.com/file/d/1BX94PcCvm1jKaWwTzTo1cgvZ4PCv-IJh/view?usp=sharing)
+
+### [Casos de Uso Iteración 2](https://drive.google.com/file/d/1Gu4tTTkD2Lklj14HbN6Bui5SS42uriJE/view?usp=sharing)
+
+### [Casos de Uso Iteración 3](https://drive.google.com/file/d/1Mm8JsrJL7YeMNm7a6rW1rHHnwnl4JV6x/view?usp=sharing)
