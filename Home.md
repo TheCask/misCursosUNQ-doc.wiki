@@ -11,3 +11,5 @@
 ### [Casos de Uso Iteración 2](https://drive.google.com/file/d/1Gu4tTTkD2Lklj14HbN6Bui5SS42uriJE/view?usp=sharing)
 
 ### [Casos de Uso Iteración 3](https://drive.google.com/file/d/1Mm8JsrJL7YeMNm7a6rW1rHHnwnl4JV6x/view?usp=sharing)
+
+### [Casos de Uso Iteración 4](https://drive.google.com/file/d/1BX94PcCvm1jKaWwTzTo1cgvZ4PCv-IJh/view?usp=sharing)
